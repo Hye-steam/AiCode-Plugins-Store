@@ -836,6 +836,45 @@
       ],
       "version": "1.0.3",
       "min_plugin_api_version": "1.0.0"
+    },
+    {
+      "id": "vanta.niang",
+      "name": {
+        "default": "Vanta Niang",
+        "zh-CN": "Vanta娘"
+      },
+      "description": {
+        "default": "VantaCode's own desktop pet: per-state animation clips, speech bubbles, draggable overlay, adjustable size.",
+        "zh-CN": "VantaCode 自研桌宠：按状态播放动画片段，带气泡台词、可拖拽、可调大小。"
+      },
+      "author": "vanta",
+      "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
+      "homepage": "https://github.com/Hye-steam/VantaCode",
+      "license": "MIT",
+      "tags": [
+        "ui"
+      ],
+      "version": "2.6.49"
+    },
+    {
+      "id": "vanta.gateway",
+      "name": {
+        "default": "VantaGate",
+        "zh-CN": "VantaGate 网关"
+      },
+      "description": {
+        "default": "Local OpenAI-compatible gateway that pools free model channels into one provider. Runs a resident HTTP server and registers itself as a provider automatically.",
+        "zh-CN": "本地 OpenAI 兼容网关，把多个免费模型渠道汇成一个供应商。插件常驻并自动注册为供应商，装完即可在模型列表里选到。"
+      },
+      "author": "vanta",
+      "repository": "https://github.com/Hye-steam/Vanta-Plugins-Store",
+      "homepage": "https://github.com/Hye-steam/VantaCode",
+      "license": "GPL-3.0",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "1.0.184"
     }
   ]
 }
