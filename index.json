@@ -838,26 +838,6 @@
       "min_plugin_api_version": "1.0.0"
     },
     {
-      "id": "vanta.gateway",
-      "name": {
-        "default": "VantaGate",
-        "zh-CN": "VantaGate 网关"
-      },
-      "description": {
-        "default": "Local OpenAI-compatible gateway that pools free model channels into a single provider. Runs a resident HTTP server on 127.0.0.1:8888.",
-        "zh-CN": "本地 OpenAI 兼容网关，把多个免费模型渠道汇成一个供应商。插件常驻，在 127.0.0.1:8888 提供标准接口。"
-      },
-      "author": "vanta",
-      "repository": "https://github.com/Hye-steam/VantaCode",
-      "homepage": "https://github.com/Hye-steam/VantaCode",
-      "license": "GPL-3.0",
-      "tags": [
-        "provider",
-        "integration"
-      ],
-      "version": "1.0.184",
-    },
-    {
       "id": "vanta.niang",
       "name": {
         "default": "Vanta Niang",
@@ -875,6 +855,26 @@
         "ui"
       ],
       "version": "2.6.49"
+    },
+    {
+      "id": "vanta.gateway",
+      "name": {
+        "default": "VantaGate",
+        "zh-CN": "VantaGate 网关"
+      },
+      "description": {
+        "default": "Local OpenAI-compatible gateway that pools free model channels into a single provider. Runs a resident HTTP server on 127.0.0.1:8888.",
+        "zh-CN": "本地 OpenAI 兼容网关，把多个免费模型渠道汇成一个供应商。插件常驻，在 127.0.0.1:8888 提供标准接口。"
+      },
+      "author": "vanta",
+      "repository": "https://github.com/Hye-steam/VantaCode",
+      "homepage": "https://github.com/Hye-steam/VantaCode",
+      "license": "GPL-3.0",
+      "tags": [
+        "provider",
+        "integration"
+      ],
+      "version": "1.0.184"
     }
   ]
 }
